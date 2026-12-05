@@ -710,7 +710,7 @@
 	)
 	(text_box "LIAISON DES PCBs\n"
 		(exclude_from_sim no)
-		(at 106.68 36.83 0)
+		(at 123.19 73.66 0)
 		(size 43.18 41.91)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -730,7 +730,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 69.85) (xy 113.03 69.85)
+			(xy 144.78 106.68) (xy 129.54 106.68)
 		)
 		(stroke
 			(width 0)
@@ -740,7 +740,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 69.85) (xy 113.03 68.58)
+			(xy 129.54 106.68) (xy 129.54 105.41)
 		)
 		(stroke
 			(width 0)
@@ -750,7 +750,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 72.39) (xy 128.27 72.39)
+			(xy 142.24 109.22) (xy 144.78 109.22)
 		)
 		(stroke
 			(width 0)
@@ -760,7 +760,7 @@
 	)
 	(hierarchical_label "TFT_RST"
 		(shape input)
-		(at 128.27 54.61 180)
+		(at 144.78 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -771,7 +771,7 @@
 	)
 	(hierarchical_label "BTN_USER"
 		(shape input)
-		(at 128.27 59.69 180)
+		(at 144.78 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -782,7 +782,7 @@
 	)
 	(hierarchical_label "ENC_B"
 		(shape input)
-		(at 128.27 64.77 180)
+		(at 144.78 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -793,7 +793,7 @@
 	)
 	(hierarchical_label "TFT_BL"
 		(shape input)
-		(at 128.27 44.45 180)
+		(at 144.78 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -804,7 +804,7 @@
 	)
 	(hierarchical_label "ENC_SW"
 		(shape input)
-		(at 128.27 67.31 180)
+		(at 144.78 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -815,7 +815,7 @@
 	)
 	(hierarchical_label "TFT_SCK"
 		(shape input)
-		(at 128.27 46.99 180)
+		(at 144.78 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -826,7 +826,7 @@
 	)
 	(hierarchical_label "TFT_DC"
 		(shape input)
-		(at 128.27 52.07 180)
+		(at 144.78 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -837,7 +837,7 @@
 	)
 	(hierarchical_label "ENC_A"
 		(shape input)
-		(at 128.27 62.23 180)
+		(at 144.78 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -848,7 +848,7 @@
 	)
 	(hierarchical_label "TFT_MOSI"
 		(shape input)
-		(at 128.27 49.53 180)
+		(at 144.78 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -859,7 +859,7 @@
 	)
 	(hierarchical_label "TFT_CS"
 		(shape input)
-		(at 128.27 57.15 180)
+		(at 144.78 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -870,7 +870,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 113.03 68.58 0)
+		(at 129.54 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -880,7 +880,7 @@
 		(dnp no)
 		(uuid "31364e5d-172c-4e75-9aff-80f23dda00bb")
 		(property "Reference" "#PWR038"
-			(at 113.03 72.39 0)
+			(at 129.54 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -891,7 +891,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 112.268 64.77 0)
+			(at 128.778 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -901,7 +901,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 68.58 0)
+			(at 129.54 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -912,7 +912,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 68.58 0)
+			(at 129.54 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -923,7 +923,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 113.03 68.58 0)
+			(at 129.54 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -947,7 +947,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x12")
-		(at 133.35 57.15 0)
+		(at 149.86 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -958,7 +958,7 @@
 		(fields_autoplaced yes)
 		(uuid "5be4c1cf-39aa-4876-9fbd-2e926f9701cd")
 		(property "Reference" "J1"
-			(at 135.89 57.1499 0)
+			(at 152.4 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -969,7 +969,7 @@
 			)
 		)
 		(property "Value" "Conn_01x12"
-			(at 135.89 59.6899 0)
+			(at 152.4 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -980,7 +980,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical"
-			(at 133.35 57.15 0)
+			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -991,7 +991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 57.15 0)
+			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1002,7 +1002,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x12, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 133.35 57.15 0)
+			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1059,7 +1059,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 125.73 72.39 0)
+		(at 142.24 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1070,7 +1070,7 @@
 		(fields_autoplaced yes)
 		(uuid "67bd62e9-9cb3-42d8-a3df-daa324787b77")
 		(property "Reference" "#PWR0104"
-			(at 125.73 78.74 0)
+			(at 142.24 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1081,7 +1081,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 125.73 77.47 0)
+			(at 142.24 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1092,7 +1092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 72.39 0)
+			(at 142.24 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1103,7 +1103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 72.39 0)
+			(at 142.24 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1114,7 +1114,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 72.39 0)
+			(at 142.24 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
