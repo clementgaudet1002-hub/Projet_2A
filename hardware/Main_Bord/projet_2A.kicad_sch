@@ -527,7 +527,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "ENTREE JACK"
+	(text_box "JACK INPUT\n"
 		(exclude_from_sim no)
 		(at 68.58 128.27 0)
 		(size 40.64 31.75)
@@ -549,10 +549,10 @@
 		)
 		(uuid "313416f1-de22-4dc6-8185-cacf22a9a00a")
 	)
-	(text_box "TROUS DE VIS"
+	(text_box "MOUNTING HOLES"
 		(exclude_from_sim no)
-		(at 73.66 172.72 0)
-		(size 30.48 27.94)
+		(at 69.85 171.45 0)
+		(size 38.1 31.75)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -569,7 +569,7 @@
 		)
 		(uuid "c967c8e2-ba1e-48d4-b93d-2eb2ae67902c")
 	)
-	(text_box "PCB SECONDAIRE\n"
+	(text_box "SECONDARY PCB\n"
 		(exclude_from_sim no)
 		(at 167.64 63.5 0)
 		(size 68.58 46.99)
@@ -590,7 +590,7 @@
 		)
 		(uuid "e2508fd7-9a9f-42bc-9f64-a8ec73f0a4a4")
 	)
-	(text_box "PCB PRINCIPAL"
+	(text_box "MAIN PCB"
 		(exclude_from_sim no)
 		(at 55.88 110.49 0)
 		(size 307.34 96.52)

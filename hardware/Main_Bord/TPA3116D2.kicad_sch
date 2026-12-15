@@ -629,7 +629,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "AMPLIFICATEUR STEREO"
+	(text_box "STEREO"
 		(exclude_from_sim no)
 		(at 157.48 53.34 0)
 		(size 46.99 40.64)
@@ -669,7 +669,7 @@
 		)
 		(uuid "b9f57898-db84-4c1f-b637-06e75aa93e57")
 	)
-	(text_box "AMPLIFICATEUR SUBWOOFER"
+	(text_box "SUBWOOFER"
 		(exclude_from_sim no)
 		(at 156.21 104.14 0)
 		(size 46.99 40.64)
